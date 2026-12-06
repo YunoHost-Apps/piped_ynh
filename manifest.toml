@@ -8,7 +8,7 @@ name = "Piped"
 description.en = "Alternative front-end for YouTube"
 description.fr = "Interface alternative pour YouTube"
 
-version = "2026.11.23~ynh2"
+version = "2026.12.01~ynh1"
 
 maintainers = [ "orhtej2" ]
 
@@ -43,8 +43,8 @@ ram.runtime = "50M"
 
     [resources.sources]
         [resources.sources.main]
-        url = "https://github.com/TeamPiped/Piped/archive/836b2a112a1826953dd8030ccfb7cb8a457a737a.tar.gz"
-        sha256 = "18447ec69a8263d2770377c24db42cb83915147e252a464e51587aa00de46a48"
+        url = "https://github.com/TeamPiped/Piped/archive/6ac2c283dd92429ca4b2ec6ccf05ea9266b60d0a.tar.gz"
+        sha256 = "7253925e34c1e7f7e60a4881a762ceff037a8c464e84af22c11e38777d466f06"
         autoupdate.strategy = "latest_github_commit"
 
         [resources.sources.api]
@@ -54,16 +54,16 @@ ram.runtime = "50M"
         autoupdate.upstream = "https://github.com/TeamPiped/Piped-Backend/"
 
         [resources.sources.proxy]
-        url = "https://github.com/TeamPiped/piped-proxy/archive/d8f7854d14a849e81a29909ad89a70967c95989b.tar.gz"
-        sha256 = "2ee80287f2a50cf72fd8c601d50dfb1b8359be0994baab38df10849413968005"
+        url = "https://github.com/TeamPiped/piped-proxy/archive/7fa2e01778c3627d3879a72c30d51d1f09925f95.tar.gz"
+        sha256 = "cc7c73a735fe43ef5718f4e198c13d88af588cbdc3410318e2491224541b8a8e"
         autoupdate.strategy = "latest_github_commit"
         autoupdate.upstream = "https://github.com/TeamPiped/piped-proxy/"
 
         [resources.sources.jdk]
-        amd64.url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz"
-        amd64.sha256 = "bb8a93f9ae6e7a693b2b721e85dbeff26ae1a77447985a8d7afcdd9c7cf6222e"
-        arm64.url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_linux_hotspot_21.0.13.1_2.tar.gz"
-        arm64.sha256 = "8c72816a6b308842d5ed1f13e5826b69c567da4784f7238d7e800efa71fe54b1"
+        amd64.url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar.gz"
+        amd64.sha256 = "d7f5d5cf865a2902b70ff549b97586a7d3f234e016f041ab447ea740c7d66d1c"
+        arm64.url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jdk_aarch64_linux_hotspot_21.0.13_9.tar.gz"
+        arm64.sha256 = "e3522e707fc7dbe2a72c30746b1e7068301a0213ecd213d4491f35a14eb55578"
         autoupdate.strategy = "latest_github_release"
         autoupdate.version_regex = "jdk-(?P<major>\\d+(\\.\\d+)+)\\+(?P<rev>.*)"
         autoupdate.upstream = "https://github.com/adoptium/temurin21-binaries"
