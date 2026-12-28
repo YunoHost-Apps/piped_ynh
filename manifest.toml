@@ -8,7 +8,7 @@ name = "Piped"
 description.en = "Alternative front-end for YouTube"
 description.fr = "Interface alternative pour YouTube"
 
-version = "2026.12.01~ynh2"
+version = "2026.12.01~ynh3"
 
 maintainers = [ "orhtej2" ]
 
@@ -54,8 +54,8 @@ ram.runtime = "50M"
         autoupdate.upstream = "https://github.com/TeamPiped/Piped-Backend/"
 
         [resources.sources.proxy]
-        url = "https://github.com/TeamPiped/piped-proxy/archive/cb214ace389e1d60a9c45b81c8fbedc0ca4c0079.tar.gz"
-        sha256 = "4e68fe0ad3cdbdcd3b3d9db499af90f828e4bc05bc042772d3ec9b030ae5cc4d"
+        url = "https://github.com/TeamPiped/piped-proxy/archive/39f9c87b0a5521928b590fac3d15403ba634f818.tar.gz"
+        sha256 = "4c8006fb1b118d41379599031a356c3f3a09018615980e454540848e7307be58"
         autoupdate.strategy = "latest_github_commit"
         autoupdate.upstream = "https://github.com/TeamPiped/piped-proxy/"
 
